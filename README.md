@@ -1,2 +1,1 @@
-# sistema-pedidos-en-linea
-Sistema de gestiÃ³n de pedidos en lÃ­nea para una empresa de comida rÃ¡pida
+"# Sistema de Gesti¢n de Pedidos en L¡nea" 
